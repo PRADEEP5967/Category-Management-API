@@ -1,0 +1,37 @@
+{
+  "name": "backend-nodejs",
+  "version": "1.0.0",
+  "description": "E-commerce Category Management API",
+  "main": "dist/server.js",
+  "scripts": {
+    "init:db": "ts-node src/database/initDatabase.ts",
+    "dev": "nodemon src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "migration:create": "node -r ts-node/register src/database/createMigration.ts",
+    "migration:run": "node -r ts-node/register src/database/runMigrations.ts"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "typescript",
+    "postgresql"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "pg": "^8.16.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.15",
+    "@types/express": "^4.17.20",
+    "@types/node": "^20.9.0",
+    "@types/pg": "^8.10.7",
+    "nodemon": "^3.0.1",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2"
+  }
+}
